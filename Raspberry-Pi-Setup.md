@@ -1,0 +1,1 @@
+[Engadget](http://www.engadget.com/2012/09/04/raspberry-pi-getting-started-guide-how-to/)
