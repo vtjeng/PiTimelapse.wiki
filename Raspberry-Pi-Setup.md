@@ -1,1 +1,2 @@
 [Engadget](http://www.engadget.com/2012/09/04/raspberry-pi-getting-started-guide-how-to/)
+[Securing the Raspberry Pi](http://raspberrypi.stackexchange.com/questions/1247/what-should-be-done-to-secure-raspberry-pi)
