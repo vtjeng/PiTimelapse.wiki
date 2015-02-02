@@ -1,3 +1,5 @@
+## Sending mail with PHP
+
     sudo apt-get install php5
 
 Configure your `ssmtp.conf` file:
