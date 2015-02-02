@@ -1,3 +1,7 @@
+## Running a script when connected to network
+
+Place the file in `etc/network/if-up.d/ipmailer`
+
 ## Sending mail with PHP
 
     sudo apt-get install php5
