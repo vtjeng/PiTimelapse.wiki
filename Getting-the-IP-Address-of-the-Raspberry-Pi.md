@@ -1,8 +1,9 @@
-## Running a script when connected to network
+## Running a script automatically
 
-Place the file in `etc/network/if-up.d/ipmailer`
+* When connected to network: Place the file in `etc/network/if-up.d/ipmailer`
+* At startup / regular intervals: `crontab -e` 
 
-## Sending mail with PHP
+## Script to send mail
 
     sudo apt-get install php5
 
