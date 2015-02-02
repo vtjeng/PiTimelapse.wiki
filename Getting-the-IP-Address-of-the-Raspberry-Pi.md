@@ -5,13 +5,11 @@
 
 ## Script to send mail
 
+Install `php` on your Raspberry Pi.
+
     sudo apt-get install php5
 
-Configure your `ssmtp.conf` file:
-
-    sudo nano /etc/ssmtp/ssmtp.conf
-
-Example contents
+Configure your `ssmtp.conf` file at `/etc/ssmtp/ssmtp.conf`. Example contents:
 
     #
     # Config file for sSMTP sendmail
@@ -40,7 +38,7 @@ Example contents
     # NO - Use the system generated From: address
     FromLineOverride=YES
 
-Write php script
+Send information in your `php` script. Example contents:
 
     <?php
     	$str = shell_exec("iwconfig && ifconfig");
